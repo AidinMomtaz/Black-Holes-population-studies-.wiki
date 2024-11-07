@@ -5,4 +5,4 @@ The name “normalizing flow” can be interpreted as the following:
 
 In normalizing flows, we wish to map simple distributions (easy to sample and evaluate densities) to complex ones (learned via data).
 
-##sample
+## sample
