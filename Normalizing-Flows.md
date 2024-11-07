@@ -12,6 +12,16 @@ In normalizing flows, we wish to map simple distributions (easy to sample and ev
 
 *Figure 1: A representation of normalizing flows, illustrating the transformation of a simple, easy-to-sample distribution into a complex target distribution. This is achieved by applying a sequence of invertible transformations, where each step leverages the change of variables theorem to update the density of the transformed variable progressively toward the desired target distribution.*
 
+# Change of Variables Formula
 
+The change of variables formula describes how to evaluate the densities of a random variable that is a deterministic transformation from another variable.
+**Change of Variables:** 
+
+**Change of Variables:** Let _Z_ and _X_ be random variables that are related by a mapping  
+$$f: \mathbb{R}^n \rightarrow \mathbb{R}^n$$ such that $$X = f(Z)$$ and $$Z = f^{-1}(X)$$. Then:
+
+$$
+p_X(\mathbf{x}) = p_Z\left(f^{-1}(\mathbf{x})\right) \left|\det\left(\frac{\partial f^{-1}(\mathbf{x})}{\partial \mathbf{x}}\right)\right|
+$$
 
 
