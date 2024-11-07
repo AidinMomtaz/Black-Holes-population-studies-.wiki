@@ -1,1 +1,1 @@
-We will review the pre-requisites needed for this project.
+We will review the prerequisites needed for this project.
