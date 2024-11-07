@@ -8,7 +8,9 @@ The name “normalizing flow” can be interpreted as the following:
 
 In normalizing flows, we wish to map simple distributions (easy to sample and evaluate densities) to complex ones (learned via data)by applying a sequence of invertible transformation functions. Flowing through a chain of transformations, we repeatedly substitute the variable for the new one according to the change of variables theorem and eventually obtain a probability distribution of the final target variable.
 
-![](images/normalizing-flow.png)
+![Normalizing Flow Transformation](https://github.com/user-attachments/assets/057285e8-d070-4d79-81a7-2e7d4b692c9c)
+
+*Figure 1: A representation of normalizing flows, illustrating the transformation of a simple, easy-to-sample distribution into a complex target distribution. This is achieved by applying a sequence of invertible transformations, where each step leverages the change of variables theorem to update the density of the transformed variable progressively toward the desired target distribution.*
 
 
 
