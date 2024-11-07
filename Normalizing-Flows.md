@@ -24,4 +24,6 @@ $$
 p_X(\mathbf{x}) = p_Z\left(f^{-1}(\mathbf{x})\right) \left|\det\left(\frac{\partial f^{-1}(\mathbf{x})}{\partial \mathbf{x}}\right)\right|
 $$
 
-
+*  The input and output dimensions must be the same.
+*  The transformation must be invertible.
+*  Computing the determinant of the Jacobian needs to be efficient and differentiable.
