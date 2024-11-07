@@ -1,1 +1,1 @@
-Welcome to the Black-Holes-Population-Studies wiki!
+We will review the pre-requisites needed for this project.
